@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Typing Speed Test</h1>
+            <button class="theme-btn" onclick="toggleTheme()">Dark / Light</button>
+        </div>
+
+        <div class="test-area">
+            <div class="quote" id="quote">Click Start to begin the test</div>
+
+            <div class="input-box">
+                <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+            </div>
+        </div>
+
+        <div class="controls">
+            <select id="timeLimit">
+                <option value="30">30 Seconds</option>
+                <option value="60" selected>60 Seconds</option>
+                <option value="120">120 Seconds</option>
+            </select>
+            <button onclick="startTest()">Start Test</button>
+            <button onclick="resetTest()">Reset</button>
+        </div>
+
+        <div class="results">
+            <div class="card">
+                <p>WPM</p>
+                <h3 id="wpm">0</h3>
+            </div>
+            <div class="card">
+                <p>Accuracy</p>
+                <h3 id="accuracy">0%</h3>
+            </div>
+            <div class="card">
+                <p>Errors</p>
+                <h3 id="errors">0</h3>
+            </div>
+            <div class="card">
+                <p>Time Left</p>
+                <h3 id="time">0s</h3>
+            </div>
+            <div class="history">
+                <div class="history-header">
+                    <h2>Test History</h2>
+                    <button class="clear-btn" onclick="clearHistory()">Clear</button>
+                </div>
+                <ul id="historyList"></ul>
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        &copy; 2026 Designed by Himanshu | Typing Speed Test Project
+    </footer>
+    <script src="java.js"></script>
+</body>
+
+</html>
